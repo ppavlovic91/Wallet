@@ -1,5 +1,19 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="Wallet.API/Wallet.API.csproj" Id="4c4fb3e1-bb45-47dc-b149-a7ebd3472f82" />
+    <Project Path="Wallet.BackgroundService/Wallet.BackgroundService.csproj" Id="d460e9b0-14e9-4804-8658-88e7604b15bb" />
+  </Folder>
+  <Folder Name="/src/Domain/">
+    <Project Path="Wallet.Domain.CacheData.Abstraction/Wallet.Domain.CacheData.Abstraction.csproj" Id="dc136e68-8ce2-4bdf-b414-afe94c173aa4" />
+    <Project Path="Wallet.Domain.Data.Abstraction/Wallet.Domain.Data.Abstraction.csproj" Id="0aace3fe-503a-46d7-bdbe-676c4c5db931" />
+    <Project Path="Wallet.Domain.DTO/Wallet.Domain.DTO.csproj" Id="f0c4bf30-8fd2-452b-83b7-eaf34f0e2908" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="Wallet.Infrastructure.CacheData/Wallet.Infrastructure.CacheData.csproj" Id="399e9184-fea3-472b-a0b0-0e23b511aa97" />
+    <Project Path="Wallet.Infrastructure.Data/Wallet.Infrastructure.Data.csproj" Id="e12b665b-c45c-4aab-bd77-cd2e36b4a8e5" />
+  </Folder>
+  <Folder Name="/src/Service/">
+    <Project Path="Wallet.Service.Abstraction/Wallet.Service.Abstraction.csproj" Id="ccd097bb-8e9f-41a7-bfc3-e127d4d8eb32" />
+    <Project Path="Wallet.Service/Wallet.Service.csproj" Id="5513e2c4-426f-4daa-990d-ad47e3506e78" />
   </Folder>
 </Solution>
